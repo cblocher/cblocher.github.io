@@ -310,6 +310,17 @@ This file is not published. `_config.yml` excludes the `docs` folder.
 - **Still not examined:** the cookie behavior of the YouTube video, and keyboard use inside both frames.
 - **Documents updated:** `docs/known-issues.md`, `docs/accessibility.md`, `docs/privacy-and-third-parties.md`, and `docs/tech-stack.md`.
 
+### D35: Thumbnails are 16:9 and fill the frame
+
+- **Date:** 2026-11-30
+- **Status:** Decided; applied on `main`
+- **Context:** The new AI skill screenshot is wide, about 2.1 to 1. In the 4:3 frame with margin from D16 it left bands of about 22 percent of the height above and below. A 16:9 frame with the same margin still left bands.
+- **Decision:** Each thumbnail is 800 by 450 pixels and fills the frame edge to edge, with the 1px border drawn by the stylesheet. This supersedes D16, which stays as written, since the log is append-only.
+- **Alternatives considered:** Keep 4:3 and recapture each screenshot at 4:3. Keep the margin, which leaves bands.
+- **Reasons:** Chris wanted no banding. Most screens are wide, so 16:9 loses little. D16 rejected cropping because it cut text mid-word. The AI skill screenshot was recaptured at 1280 by 720 to avoid that. Teal usability and Style guide game each lose about 10 percent of their height, and no text is cut mid-word.
+- **Exception:** The Coming soon placeholder is a blurred image with no content, so it is cut to a 16:9 slice.
+- **Documents updated:** `docs/content-guide.md`, `docs/architecture.md`, `docs/design-system.md`, `docs/tech-stack.md`, `README.md`, and `_originals/manifest.md`.
+
 ---
 
 ## Open decisions

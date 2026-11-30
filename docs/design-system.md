@@ -87,7 +87,7 @@ On a case study page, text stays in the 800 px column. The hero, facts, and embe
 | Keyboard focus ring | `_sass/_accessibility.scss` | A 3 px dark outline with a white halo, on every link, button, frame, and focusable item |
 | Header and navigation | `_sass/_layout.scss`, `_includes/nav.html` | The current page is underlined and marked `aria-current` |
 | Hero | `_sass/_cards.scss` | The home page intro |
-| Case study card | `_sass/_cards.scss`, `_includes/project-cards.html` | A 4:3 thumbnail with a 1px border, a title, and a summary. The "Coming soon" card is the same card without a link. |
+| Case study card | `_sass/_cards.scss`, `_includes/project-cards.html` | A 16:9 thumbnail that fills the frame, with a 1px border, a title, and a summary. The "Coming soon" card is the same card without a link. |
 | Case study page | `_sass/_project.scss`, `_layouts/project.html` | Title, summary, hero, Overview, Goal, Results, facts, body |
 | Figure | `_sass/_project.scss`, `_includes/figure.html` | Image with a 1px border and a centered italic caption |
 | Embed | `_sass/_project.scss`, `_includes/embed.html` | 16:9 frame (4:5 on phones) and an "Open in a new tab" link |

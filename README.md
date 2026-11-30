@@ -46,7 +46,7 @@ Two game demos, `projects-doc-quest.html` and `projects-ai-headline-hero.html`, 
 ## How to add a project
 
 1. Put the full-size images in `_originals/<project>/`.
-2. Make web copies (about 2000 pixels wide at most) in `assets/images/projects/<project>/`. Add a 4:3 thumbnail named `thumbnail.webp`, 800 x 600 pixels.
+2. Make web copies (about 2000 pixels wide at most) in `assets/images/projects/<project>/`. Add a 16:9 thumbnail named `thumbnail.webp`, 800 x 450 pixels.
 3. Copy an existing file in `projects/` and rename it, for example `projects/new-project.md`.
 4. Fill in the settings between the two `---` lines at the top: `title`, `summary`, `order`, `thumbnail`, `hero`, `facts`, and `redirect_from` if the page replaces an old address.
 5. Write the body in Markdown. Start sections at `##`. The page title is already the H1.

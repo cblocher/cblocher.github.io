@@ -25,7 +25,7 @@ Each case study is one file in `projects/`. The settings at the top (between the
 | `card_title` | The title on the home page card, if different from `title` | No |
 | `card_summary` | The text on the home page card, if different from `summary` | No |
 | `order` | The position of the card (1 comes first) | Yes |
-| `thumbnail` | The 800 by 600 card image | Yes |
+| `thumbnail` | The 800 by 450 card image | Yes |
 | `hero` | The top image: `src`, `alt`, and optionally `shape: portrait` for a tall image | No |
 | `overview`, `goal`, `results` | The three columns under the hero. Markdown links work. | No |
 | `facts` | Team, role, timeline, tools, as `Label: "value"` lines | No |
@@ -48,7 +48,7 @@ Each case study is one file in `projects/`. The settings at the top (between the
 
 1. Put the full-size images in `_originals/<project>/` exactly as they were exported. Never edit them.
 2. Make web copies in `assets/images/projects/<project>/`. Resize anything wider than 2000 px to 2000 px wide. Save as WebP, or keep PNG for logos and diagrams.
-3. Make a thumbnail named `thumbnail.webp`, 800 by 600 pixels. Fit the whole screen inside the frame on the page background color (`#F3F4F6`) with about 6 percent of margin. Do not crop. The 1px border comes from the stylesheet.
+3. Make a thumbnail named `thumbnail.webp`, 800 by 450 pixels (16:9). Fill the frame edge to edge, with no margin. Capture the screen at 1280 by 720 pixels where you can. If you have to trim a wider or taller screen, never cut text mid-word. Recapture the screen instead. The 1px border comes from the stylesheet.
 4. Copy an existing file in `projects/` to a new name, such as `projects/new-project.md`, and edit the settings.
 5. Add rows for the new images to `_originals/manifest.md`.
 6. Run Vale, build the site, and check the page (see `workflow-and-maintenance.md`).

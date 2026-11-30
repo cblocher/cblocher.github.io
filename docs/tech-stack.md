@@ -18,7 +18,7 @@ Decision IDs (D01 and so on) point to entries in `decision-log.md`, which holds 
 | Theme | None (D09, D28) | The default Primer theme | The site has its own layouts and styles | None |
 | Fonts | Google Fonts, loaded from Google | Self-hosted fonts, system fonts | Simple, and matches the original design | Every page makes a request to Google (see the privacy document) |
 | Images | WebP and PNG, resized to 2000 px at most, originals kept untouched (D15) | Automatic image pipeline | Originals are never degraded, and web copies can be rebuilt | Web copies are made by hand |
-| Thumbnails | 800 by 600 pixels, whole screen fitted, 1px border from CSS (D16) | Crop to fill, device-frame mockups | Nothing is cut off, and all four are the same size | Smaller screens inside the frame |
+| Thumbnails | 800 by 450 pixels, fills the frame, 1px border from CSS (D35, replacing D16) | Fit with a margin, device-frame mockups | No bands, and all are the same size | Wide or tall screens lose some height or width unless recaptured at 16:9 |
 | Redirects | `jekyll-redirect-from` plugin (D07) | A server-side redirect file | Supported by GitHub Pages, old links keep working | Redirects are page-based (meta refresh), not HTTP 301 |
 | Search engine files | `jekyll-sitemap` plugin, a hand-written `robots.txt`, and a custom 404 page (D33) | Writing the sitemap by hand | The sitemap updates itself as pages are added | The `.txt` file needs a forced `git add` because of `.gitignore` |
 | SEO tags | `jekyll-seo-tag` plugin, with the tab title written by hand (D30) | Writing all tags by hand | Description, sharing tags, and canonical address with little code | The plugin's own title format was wrong for this site |

@@ -94,7 +94,7 @@ Data lives in `_data/coming_soon.yml` (the placeholder card).
 | Folder | What it holds | Published? |
 |--------|---------------|------------|
 | `_originals/` | Full-size originals, never edited, plus `manifest.md` | No |
-| `assets/images/projects/<project>/` | Web copies and the 4:3 thumbnail for each case study | Yes |
+| `assets/images/projects/<project>/` | Web copies and the 16:9 thumbnail for each case study | Yes |
 | `assets/images/about/`, `roles/`, `certs/` | Images for the About page | Yes |
 
 ---
