@@ -27,7 +27,9 @@ I built a 500-line AI system. I don’t write code. Here’s how content design 
 
 If you’re a content professional wondering whether AI can actually help you do better work: it can, but only after you teach it how you approach your content workflow. The new content connections that the custom Claude skill can expose will be eye-opening. If you’re a hiring manager wondering what content design expertise looks like in practice? It looks like someone who can build an approach like this and defend why every piece of it matters.
 
-TLDR: Download the [technical-content-design.zip](https://github.com/cblocher/cblocher.github.io/blob/main/assets/downloads/README.md) from GitHub and try it out.
+TLDR: Download the [blocher-tech-content skill](https://github.com/cblocher/cblocher.github.io/blob/main/assets/downloads/README.md) from GitHub and try it out.
+
+Update, November 2026: The skill is now called blocher-tech-content. Version 1.5 adds a pre-submission review and WCAG 2.2 guidance. The story below describes the first build.
 
 ## What is a custom skill?
 
