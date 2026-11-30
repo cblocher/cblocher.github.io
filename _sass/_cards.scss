@@ -44,11 +44,11 @@
   transform: scale(1.02);
 }
 
-// Thumbnails are 4:3 images with a 1px border and no background fill.
+// Thumbnails are 16:9 images with a 1px border and no background fill.
 .project-thumb {
   display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 16 / 9;
   margin-bottom: var(--space-lg);
   overflow: hidden;
   border: 1px solid var(--border);
