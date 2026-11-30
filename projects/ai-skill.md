@@ -6,8 +6,8 @@ card_summary: "Created a custom Claude skill to automate full-stack content work
 order: 1
 thumbnail: /assets/images/projects/ai-skill/thumbnail.webp
 hero:
-  src: /assets/images/projects/ai-skill/skill-files-list.png
-  alt: "A list of the skill's files: technical-content-design, a skill file, an accessibility checklist, a content type catalog, and drafting guidance, each with a Download button."
+  src: /assets/images/projects/ai-skill/skill-files-list-v1-5.png
+  alt: "The Claude Plugins page for the blocher-tech-content skill, showing Version 1.5, its description, and the file skills/blocher-tech-content/SKILL.md."
 overview: >-
   I built a custom AI skill for Claude (Anthropic) that captures how I approach full-stack content design because I knew I could do better than just ad hoc prompting.
 goal: >-
