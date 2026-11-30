@@ -69,7 +69,7 @@ The AI skill thumbnail is built from `skill-files-list-v1-5-16x9.png` in `_origi
 
 ## Thumbnails
 
-Each project has `assets/images/projects/<project>/thumbnail.webp`, 800 x 600 pixels (4:3). It is built from that project's `thumbnail-source` file, with the whole screen fitted inside the frame on the page background color (`#F3F4F6`) and about 6 percent of space around it. Nothing is cropped. The 1px border comes from the stylesheet, not from the image.
+Each project has `assets/images/projects/<project>/thumbnail.webp`, 800 x 450 pixels (16:9). It is built from that project's `thumbnail-source` file, scaled to fill the frame edge to edge with no space around it. A wider or taller screen loses a little height or width, and no text is cut mid-word. The 1px border comes from the stylesheet, not from the image.
 
 ---
 
@@ -96,4 +96,4 @@ Pages at the source: [about](https://uxfol.io/p/5a5a1147/about)
 
 | Original | Size | Role | UXfolio file | Web copy |
 |----------|------|------|--------------|----------|
-| `_originals/coming-soon/coming-soon.webp` | 254x551 | placeholder card | `HePNCqXqAS0biy3P.webp` | `assets/images/projects/coming-soon/thumbnail.webp` (800x600, whole image fitted on the page background) |
+| `_originals/coming-soon/coming-soon.webp` | 254x551 | placeholder card | `HePNCqXqAS0biy3P.webp` | `assets/images/projects/coming-soon/thumbnail.webp` (800x450, a 16:9 slice of the blurred placeholder) |
