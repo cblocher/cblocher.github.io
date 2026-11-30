@@ -12,6 +12,7 @@ Pages at the source: [ai-skill](https://uxfol.io/p/5a5a1147/ace10a4d), [digital-
 |----------|------|------|--------------|----------|
 | `skill-files-list.png` | 947x532 | hero | `GqH7vENNQRFDFhPZ.png` | `assets/images/projects/ai-skill/skill-files-list.png` (947x532, copied unchanged) |
 | `skill-files-list-v1-5.png` | 1170x560 | hero | Screenshot taken 2026-11-30 (also the UXfolio hero) | `assets/images/projects/ai-skill/skill-files-list-v1-5.png` (1170x560, copied unchanged) |
+| `skill-files-list-v1-5-16x9.png` | 1280x720 | thumbnail source | Screenshot taken 2026-11-30 | Not copied to `assets/`. The AI skill thumbnail is built from it. |
 | `generic-prompts.png` | 1024x797 | figure | `LSoEZalTHsjSYOEH.png` | `assets/images/projects/ai-skill/generic-prompts.png` (1024x797, copied unchanged) |
 | `workflow.png` | 782x552 | figure | `nlSgXkdP53mnHmwP.png` | `assets/images/projects/ai-skill/workflow.png` (782x552, copied unchanged) |
 | `content-context.png` | 1024x797 | figure | `6QFQgKKAZsSJBc1q.png` | `assets/images/projects/ai-skill/content-context.png` (1024x797, copied unchanged) |
@@ -62,7 +63,7 @@ The screens that each project's thumbnail is built from.
 | `_originals/teal-usability/thumbnail-source.webp` | 2351x1469 | `Z1kRsfRS7Afr2WrK.webp` | `assets/images/projects/teal-usability/thumbnail.webp` |
 | `_originals/style-guide-game/thumbnail-source.png` | 1422x888 | `ZtoVuLuF8wL2EJls.CroppedThumbnailImage` | `assets/images/projects/style-guide-game/thumbnail.webp` |
 
-The AI skill thumbnail is built from `skill-files-list-v1-5.png` in `_originals/ai-skill/`.
+The AI skill thumbnail is built from `skill-files-list-v1-5-16x9.png` in `_originals/ai-skill/`.
 
 ---
 
