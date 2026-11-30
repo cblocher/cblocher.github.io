@@ -30,7 +30,6 @@ The Figma frame on the Teal page and the YouTube video on the AI skill page were
 | Figma frame sets cookies | Figma sets three cookies on the Teal page when the frame loads | Replace the frame with a screenshot and a link, or add a notice |
 | No public accessibility statement | Recommended for a portfolio site | Add a short `accessibility.md` page, with the owner's approval |
 | Role photo shows other companies' app icons | The Content Designer photo on About, unchanged from UXfolio | Replace the photo, on UXfolio first |
-| The downloads page heading breaks the sentence-case rule | The heading in `assets/downloads/README.md` is "README - Technical Content Design — Claude Skill." The file is not to be changed. | None |
 
 ---
 

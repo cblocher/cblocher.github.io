@@ -118,7 +118,7 @@ Files that start with a dot (`.vale.ini`, `.github/`, `.gitignore`) are skipped 
 | File | Why it is separate |
 |------|--------------------|
 | `projects-ai-headline-hero.html` and `projects-doc-quest.html` | Two game demos, written as complete HTML pages with their own styles. They use Tailwind from a CDN. They stay at these addresses because the UXfolio portfolio links to them. |
-| `assets/downloads/README.md` | Published as a page at `/assets/downloads/`. It belongs to the downloadable skill, and UXfolio links to its GitHub address. Do not change it. |
+| `assets/downloads/README.md` | Published as a page at `/assets/downloads/`. It is the download page for the skill, and UXfolio links to its GitHub address. Update it only with a new skill release, and keep its zip link in step with the release. |
 
 ---
 

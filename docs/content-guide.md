@@ -100,7 +100,7 @@ Write alt text in plain sentences. Do not start with "Image of" or "Picture of."
 
 ## Things not to change
 
-- `assets/downloads/`. It holds the README for the published skill, and UXfolio links to it.
+- `assets/downloads/`. It holds the download page for the published skill, and UXfolio links to it. Update it only with a new skill release.
 - `_originals/` files. Add to it, but never edit an original.
 - The addresses of the two game pages. UXfolio links to them.
 - Old redirects. Once an address is published, keep its `redirect_from` entry.

@@ -26,7 +26,7 @@ cblocher.github.io/
 ├── assets/
 │   ├── css/main.scss      Builds the one stylesheet from _sass
 │   ├── images/            Web-ready images, grouped by where they appear
-│   └── downloads/         Published files. Do not change anything here.
+│   └── downloads/         The skill's download page. Update it only with a new skill release.
 ├── _originals/            Full-size source images. Never edited, never published.
 ├── _vale/                 Writing-check rules (see Writing checks below)
 ├── .vale.ini              Writing-check settings
@@ -66,7 +66,7 @@ Two game demos, `projects-doc-quest.html` and `projects-ai-headline-hero.html`, 
 - **Alt text on every image.** Use `alt=""` only for a picture that adds nothing the text does not say.
 - **One H1 per page.** The layout writes it from `title`. Body headings start at H2 and never skip a level.
 - **Keep old addresses alive.** When a page moves, list the old address under `redirect_from` in its settings.
-- **Do not change `assets/downloads/`.** It holds the README for the published skill.
+- **Change `assets/downloads/` only for a new skill release.** It holds the download page for the published skill, and UXfolio links to it. Update it together with the release zip.
 
 ---
 

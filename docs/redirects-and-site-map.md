@@ -16,7 +16,7 @@ Every address on the site and every old address that still works. Last reviewed:
 | `/projects/style-guide-game/` | Gamifying a style guide | `projects/style-guide-game.md` |
 | `/projects-ai-headline-hero.html` | Headline Hero (game) | `projects-ai-headline-hero.html` |
 | `/projects-doc-quest.html` | The Documentation Quest (game) | `projects-doc-quest.html` |
-| `/assets/downloads/` | The skill's README | `assets/downloads/README.md` |
+| `/assets/downloads/` | The skill's download page | `assets/downloads/README.md` |
 | `/assets/css/main.css` | The stylesheet | `assets/css/main.scss` and `_sass/` |
 | `/sitemap.xml` | The list of pages for search engines, written by the `jekyll-sitemap` plugin | Generated |
 | `/robots.txt` | Tells crawlers they may visit everything and where the sitemap is | `robots.txt` |
@@ -58,6 +58,6 @@ The `jekyll-redirect-from` plugin writes a small page at each old address. The p
 | `/projects-ai-headline-hero.html` | UXfolio, onboarding case study ("Give it a try!") | Yes |
 | `/projects-doc-quest.html` | UXfolio, onboarding case study ("Documentation Quest") | Yes |
 | `https://github.com/cblocher/cblocher.github.io/blob/main/assets/downloads/README.md` | UXfolio, AI skill case study ("Try it") | Yes |
-| `https://github.com/cblocher/cblocher.github.io/releases/download/v1.0/technical-content-design.zip` | `assets/downloads/README.md` | Yes. The v1.0 release exists, with the zip attached. |
+| `https://github.com/cblocher/cblocher.github.io/releases/download/v1.5/blocher-tech-content.zip` | `assets/downloads/README.md` | Yes. The v1.5 release has the zip attached. The v1.0 release still exists, but the page no longer links to it. |
 
 Do not rename or move the files behind these links without updating UXfolio first.
